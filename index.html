@@ -1,0 +1,251 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BloomHaus</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav>
+        <div class="logo">BloomHaus</div>
+
+        <ul class="nav-links">
+            <li><a href="#about">About</a></li>
+            <li><a href="#products">Products</a></li>
+            <li><a href="#reserve">Reserve</a></li>
+        </ul>
+    </nav>
+
+    <section id="home" class="hero">
+        <h1>BloomHaus</h1>
+        <p>A place for blooms.</p>
+    </section>
+
+    <section id="about" class="about">
+        <h2>About Us</h2>
+
+        <h3>The BloomHaus</h3>
+        <p>
+            BloomHaus provide fresh and beautiful flowers for your occasion, from birthdays,
+            anniversaries, weddings, celebrations or a "just because" moments.
+
+            We tend to bring elegance, romance, and happiness through arrangements
+            of our blooms product.
+        </p>
+
+        <h3>The Owner</h3>
+        <p>Myka Gonzales</p>
+
+        <h3>BloomHaus Store Hours</h3>
+        <p>Monday - Saturday: 8:00 AM - 7:00 PM</p>
+        <p>Sunday: 9:00 AM - 5:00 PM</p>
+
+        <h3>Reservation Rules</h3>
+        <ul>
+            <li>Reservations must be made at least 48 hours in advance.</li>
+            <li>Full name and contact number are required.</li>
+            <li>Orders may be cancelled up to 24 hours before pickup.</li>
+            <li>Reserved flowers must be claimed on the chosen date.</li>
+        </ul>
+    </section>
+
+    <section id="products" class="products">
+
+        <h1>Our Products</h1>
+        <h2>Flowers</h2>
+
+        <div class="product-container">
+
+            <div class="card">
+                <img src="https://images.pexels.com/photos/8345861/pexels-photo-8345861.jpeg"
+                     alt="Peonies">
+                <h3>Peonies</h3>
+            </div>
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1455659817273-f96807779a8a?w=400"
+                     alt="Sunflowers">
+                <h3>Sunflowers</h3>
+            </div>
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1494972308805-463bc619d34e?w=400"
+                     alt="Roses">
+                <h3>Roses</h3>
+            </div>
+
+            <div class="card">
+                <img src="https://images.pexels.com/photos/11883994/pexels-photo-11883994.jpeg"
+                     alt="Carnations">
+                <h3>Carnations</h3>
+            </div>
+
+            <div class="card">
+                <img src="https://images.pexels.com/photos/19536274/pexels-photo-19536274.jpeg"
+                     alt="Lilies">
+                <h3>Lilies</h3>
+            </div>
+
+        </div>
+
+        <div class="price-list">
+            <h2>Price List</h2>
+
+            <div class="price-container">
+
+                <div class="price-card">
+                    <h3>Per Piece</h3>
+                    <p>₱70</p>
+                </div>
+
+                <div class="price-card">
+                    <h3>Small Bouquet</h3>
+                    <p>₱700</p>
+                </div>
+
+                <div class="price-card">
+                    <h3>Large Bouquet</h3>
+                    <p>₱1,200</p>
+                </div>
+
+                <div class="price-card">
+                    <h3>Centerpiece</h3>
+                    <p>₱1,000</p>
+                </div>
+
+                <div class="price-card">
+                    <h3>Long and Low</h3>
+                    <p>₱500</p>
+                </div>
+
+            </div>
+        </div>
+
+    </section>
+
+    <section id="reserve" class="reserve">
+        <h2>Reserve Flowers</h2>
+
+        <form id="reserveForm" class="reserve-form">
+
+            <h3>Customer Information</h3>
+
+            <input type="text" name="fullname"
+                   placeholder="Full Name" required>
+
+            <input type="email" name="email"
+                   placeholder="Email Address" required>
+
+            <input type="tel" name="contact"
+                   placeholder="Contact Number" required>
+
+            <h3>Choose Your Flowers</h3>
+
+            <div class="choice-container">
+
+                <label>
+                    <input type="checkbox" name="flowers" value="Peonies">
+                    Peonies
+                </label>
+
+                <label>
+                    <input type="checkbox" name="flowers" value="Sunflowers">
+                    Sunflowers
+                </label>
+
+                <label>
+                    <input type="checkbox" name="flowers" value="Roses">
+                    Roses
+                </label>
+
+                <label>
+                    <input type="checkbox" name="flowers" value="Carnations">
+                    Carnations
+                </label>
+
+                <label>
+                    <input type="checkbox" name="flowers" value="Lilies">
+                    Lilies
+                </label>
+
+            </div>
+
+            <h3>Choose Your Arrangement</h3>
+
+            <select name="arrangement" required>
+                <option value="" disabled selected>Select Price List</option>
+                <option value="70">Per Piece - ₱70</option>
+                <option value="700">Small Bouquet - ₱700</option>
+                <option value="1200">Large Bouquet - ₱1,200</option>
+                <option value="1000">Centerpiece - ₱1,000</option>
+                <option value="500">Long and Low - ₱500</option>
+            </select>
+
+            <h3>Quantity</h3>
+
+            <input type="number" name="quantity"
+                   placeholder="Enter Quantity"
+                   min="1" max="10" step="1" required>
+
+            <h3>Claiming Date</h3>
+
+            <input type="date" name="date" required>
+
+            <button type="submit">Submit Reservation</button>
+
+        </form>
+
+        <div id="summaryPopup" class="popup-overlay">
+
+            <div class="popup-box">
+
+                <h2>Reservation Summary</h2>
+
+                <p class="success-message">
+                    Your reservation details are ready!
+                </p>
+
+                <p class="success-message">
+                    Take a screenshot for your copy.
+                </p>
+
+                <div id="summaryDetails"></div>
+
+                <div class="total-price">
+                    <span>Total Price:</span>
+                    <span id="totalPrice">₱0</span>
+                </div>
+
+                <button type="button" onclick="closePopup()">
+                    Close
+                </button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <footer class="footer">
+
+        <h2>🌸</h2>
+
+        <div class="footer-links">
+            <a href="#home">BloomHaus</a>
+        </div>
+
+        <p class="copyright">
+            &copy; 2026
+        </p>
+
+        <p>All Rights Reserved.</p>
+
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
