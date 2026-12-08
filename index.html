@@ -198,34 +198,18 @@
 
         </form>
 
-        <div id="summaryPopup" class="popup-overlay">
+    <div id="summaryPopup" class="popup">
+    <div class="popup-content">
+        <h2>Reservation Summary</h2>
 
-            <div class="popup-box">
+        <div id="summaryDetails"></div>
 
-                <h2>Reservation Summary</h2>
+        <p><strong>Total Price:</strong></p>
+        <h3 id="totalPrice"></h3>
 
-                <p class="success-message">
-                    Your reservation details are ready!
-                </p>
-
-                <p class="success-message">
-                    Take a screenshot for your copy.
-                </p>
-
-                <div id="summaryDetails"></div>
-
-                <div class="total-price">
-                    <span>Total Price:</span>
-                    <span id="totalPrice">₱0</span>
-                </div>
-
-                <button type="button" onclick="closePopup()">
-                    Close
-                </button>
-
-            </div>
-
-        </div>
+        <button type="button" onclick="closePopup()">Close</button>
+    </div>
+    </div>
 
     </section>
 

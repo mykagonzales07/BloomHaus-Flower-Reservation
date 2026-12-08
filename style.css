@@ -254,20 +254,17 @@ ul {
     color:#741a1a
 }
 
+
+/* RESERVATION SUMMARY POPUP */
 #summaryPopup {
     display: none;
-}
-
-/* POPUP */
-.popup {
-    display: none;
     position: fixed;
-    z-index: 1000;
+    z-index: 9999;
     top: 0;
     left: 0;
     width: 100%;
     height: 100%;
-    background-color: rgba(0, 0, 0, 0.6);
+    background-color: rgba(0, 0, 0, 0.65);
     justify-content: center;
     align-items: center;
     padding: 20px;
@@ -276,30 +273,70 @@ ul {
 .popup-content {
     background-color: #FAF8F2;
     width: 100%;
-    max-width: 450px;
+    max-width: 500px;
+    max-height: 85vh;
+    overflow-y: auto;
     padding: 30px;
     border-radius: 10px;
-    text-align: center;
+    text-align: left;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.25);
 }
 
 .popup-content h2 {
     color: #741a1a;
-    margin-bottom: 15px;
+    text-align: center;
+    margin-bottom: 20px;
 }
 
-.popup-content p {
+#summaryDetails {
+    margin-bottom: 20px;
+}
+
+#summaryDetails p {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    color: #352106;
     margin-bottom: 10px;
+    padding-bottom: 8px;
+    border-bottom: 1px solid #d3aeae;
+    overflow-wrap: anywhere;
+}
+
+#summaryDetails strong {
+    min-width: 120px;
+}
+
+.popup-content > p {
+    color: #352106;
+    margin-bottom: 5px;
+}
+
+#totalPrice {
+    color: #741a1a;
+    font-size: 25px;
+    margin-bottom: 30px;
+    text-align: right;
 }
 
 .popup-content button {
+    display: block;
+    width: 100%;
     margin-top: 20px;
-    padding: 10px 25px;
+    padding: 12px;
     background-color: #741a1a;
     color: #FAF8F2;
     border: none;
     border-radius: 5px;
     cursor: pointer;
+    font-family: "Times New Roman", serif;
+    font-size: 17px;
 }
+
+.popup-content button:hover {
+    background-color: #352106;
+}
+
 
 /* FOOTER */
 footer {
