@@ -240,7 +240,6 @@ ul {
     padding: 13px;
     border: none;
     border-radius: 5px;
-
     background-color: #741a1a;
     color: #FAF8F2;
     font-family: "Times New Roman", serif;
@@ -251,9 +250,8 @@ ul {
 
 .reserve button:hover {
     background-color: #FAF8F2;
-    color:#741a1a
+    color: #741a1a;
 }
-
 
 /* RESERVATION SUMMARY POPUP */
 #summaryPopup {
@@ -337,7 +335,6 @@ ul {
     background-color: #352106;
 }
 
-
 /* FOOTER */
 footer {
     background-color: #741a1a;
@@ -396,22 +393,30 @@ footer a {
         display: block;
     }
 
-    .nav-links a {
-    display: block;
-    font-size: 17px;
-    padding: 8px 12px;
-    white-space: nowrap;
-    color: #741a1a;
-    background-color: #FAF8F2;
-    border: 1px solid #FAF8F2;
-    border-radius: 5px;
-}
-
-    .nav-links a:hover {
-    background-color: #fff6dc;
-    color: #741a1a;
+    /* MOBILE NAVIGATION FIX */
+    nav .nav-links li a {
+        display: block !important;
+        color: #741a1a !important;
+        -webkit-text-fill-color: #741a1a !important;
+        background-color: #FAF8F2 !important;
+        border: 1px solid #FAF8F2;
+        border-radius: 5px;
+        font-family: "Times New Roman", serif;
+        font-size: 17px !important;
+        font-weight: normal;
+        text-decoration: none;
+        padding: 8px 12px;
+        white-space: nowrap;
+        visibility: visible;
+        opacity: 1;
     }
-    
+
+    nav .nav-links li a:hover {
+        background-color: #fff6dc !important;
+        color: #741a1a !important;
+        -webkit-text-fill-color: #741a1a !important;
+    }
+
     .hero {
         min-height: 55vh;
         padding: 45px 15px;
@@ -473,4 +478,3 @@ footer a {
         padding: 20px 15px;
     }
 }
-
