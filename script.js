@@ -1,6 +1,9 @@
 
 const form = document.getElementById('reserveForm');
 
+// Hide reservation summary when the page first loads
+document.getElementById('summaryPopup').style.display = "none";
+
 // Get today's date using local time
 function getToday() {
     const today = new Date();
@@ -116,7 +119,7 @@ form.addEventListener('submit', function(event) {
     document.getElementById('totalPrice').textContent =
         "₱" + total.toLocaleString("en-PH");
 
-    // Show reservation popup
+    // Show reservation popup only after successful submission
     document.getElementById('summaryPopup').style.display = "flex";
 
 });
