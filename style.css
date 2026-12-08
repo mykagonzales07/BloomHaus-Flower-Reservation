@@ -13,465 +13,411 @@ body {
     font-family: "Times New Roman", serif;
     background-color: #FAF8F2;
     color: #352106;
+    line-height: 1.6;
 }
 
-
-
-
-
+/* NAVIGATION */
 nav {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    padding: 22px 60px;
+    padding: 22px 8%;
     background-color: #741a1a;
 }
 
 .logo {
-    font-size: 32px;
+    color: #FAF8F2;
+    font-size: 28px;
     font-weight: bold;
-    color: #E8DED0;
-    letter-spacing: 2px;
+    letter-spacing: 1px;
 }
 
 .nav-links {
     display: flex;
+    align-items: center;
+    gap: 25px;
     list-style: none;
-    gap: 15px;
 }
 
 .nav-links a {
-    text-decoration: none;
-    color: #741a1a;
-    font-weight: bold;
-    font-size: 20px;
     display: inline-block;
-    padding: 12px 23px;
-    background-color: #FAF8F2;
+    color: #FAF8F2;
+    text-decoration: none;
+    font-size: 17px;
+    padding: 8px 15px;
+    border: 1px solid #FAF8F2;
     border-radius: 5px;
     transition: 0.3s;
 }
 
 .nav-links a:hover {
-    background-color: #C4A77D;
+    background-color: #FAF8F2;
     color: #741a1a;
 }
 
-
-
-
-
+/* HERO */
 .hero {
-    height: 85vh;
+    min-height: 75vh;
     display: flex;
     flex-direction: column;
     justify-content: center;
     align-items: center;
     text-align: center;
-    padding: 30px;
+    padding: 60px 20px;
     background-color: #FAF8F2;
 }
 
 .hero h1 {
-    font-size: 95px;
-    color: #201301;
-    font-weight: bold;
+    font-size: 65px;
+    color: #741a1a;
+    margin-bottom: 10px;
     letter-spacing: 2px;
 }
 
 .hero p {
-    font-size: 24px;
-    color: #354638;
-    margin-top: 15px;
-    letter-spacing: 1px;
+    font-size: 22px;
+    color: #352106;
 }
 
-
-
-
-
-.about {
-    padding: 100px 80px;
-    background-color: #d3aeae;
+/* GENERAL SECTIONS */
+section {
+    padding: 65px 8%;
 }
 
-.about h2 {
+section h2 {
     text-align: center;
-    margin-bottom: 40px;
-    color: #201301;
-    font-size: 38px;
+    color: #741a1a;
+    font-size: 35px;
+    margin-bottom: 30px;
 }
 
-.about h3 {
-    margin-top: 25px;
-    margin-bottom: 12px;
-    color: #201301;
-    font-size: 25px;
+/* ABOUT */
+.about {
+    text-align: center;
 }
 
-.about p,
-.about li {
-    line-height: 1.9;
-    color: #354638;
+.about p {
+    max-width: 850px;
+    margin: 0 auto 15px;
     font-size: 18px;
 }
 
-
-
-
-
+/* PRODUCTS */
 .products {
-    padding: 100px 50px;
-    background-color: #FAF8F2;
-}
-
-.products h1 {
     text-align: center;
-    color: #352106;
-    font-size: 38px;
-    margin-bottom: 50px;
-}
-
-.products h2 {
-    text-align: center;
-    color: #352106;
-    font-size: 32px;
-    margin-bottom: 50px;
 }
 
 .product-container {
-    display: flex;
-    justify-content: center;
-    align-items: stretch;
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
     gap: 20px;
-    flex-wrap: nowrap;
+    margin-top: 30px;
 }
-
-
-
-
 
 .card {
-    background-color: white;
-    flex: 1;
-    min-width: 0;
-    max-width: 230px;
-    border-radius: 8px;
-    overflow: hidden;
-    box-shadow: 0 5px 18px rgba(53, 70, 56, 0.12);
-    transition: 0.3s;
-}
-
-.card:hover {
-    transform: translateY(-7px);
+    background-color: #fff;
+    border: 1px solid #d3aeae;
+    border-radius: 10px;
+    padding: 15px;
+    text-align: center;
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.08);
 }
 
 .card img {
     width: 100%;
-    height: 220px;
+    height: 190px;
     object-fit: cover;
+    border-radius: 7px;
+    margin-bottom: 12px;
 }
 
 .card h3 {
-    padding: 18px 5px;
-    text-align: center;
-    color: #354638;
-    font-size: 22px;
-}
-
-
-
-
-
-.price-list {
-    padding: 70px 50px;
-    margin-top: 30px;
-}
-
-.price-list h2 {
-    text-align: center;
-    color: #352106;
-    font-size: 32px;
-    margin-bottom: 40px;
-}
-
-.price-container {
-    display: flex;
-    justify-content: center;
-    align-items: stretch;
-    gap: 20px;
-    flex-wrap: nowrap;
-}
-
-.price-card {
-    flex: 1;
-    min-width: 0;
-    background-color: white;
-    padding: 30px 10px;
-    text-align: center;
-    border-radius: 8px;
-    box-shadow: 0 5px 18px rgba(53, 70, 56, 0.12);
-    transition: 0.3s;
-}
-
-.price-card:hover {
-    transform: translateY(-7px);
-}
-
-.price-card h3 {
-    color: #354638;
-    font-size: 20px;
-    margin-bottom: 15px;
-}
-
-.price-card p {
-    color: #78816A;
-    font-size: 24px;
-    font-weight: bold;
-}
-
-
-
-
-
-@media (max-width: 700px) {
-    .price-container {
-        flex-wrap: wrap;
-    }
-
-    .price-card {
-        flex: 1 1 150px;
-    }
-}
-
-
-
-
-
-html, body {
-    margin: 0;
-    padding: 0;
-    width: 100%;
-}
-
-.reserve {
-    width: 100vw;
-    max-width: none;
-    margin-left: calc(50% - 50vw);
-    margin-right: calc(50% - 50vw);
-    padding: 100px 50px;
-    box-sizing: border-box;
-    border-radius: 0;
-    background-color: #d3aeae;
-}
-
-.reserve h2 {
-    text-align: center;
-    color: #352106;
-    font-size: 38px;
-    margin-bottom: 40px;
-}
-
-form {
-    max-width: 500px;
-    margin: auto;
-    padding: 35px;
-    display: flex;
-    flex-direction: column;
-    gap: 18px;
-    background-color: #FAF8F2;
-    border-radius: 10px;
-    box-shadow: 0 5px 18px rgba(53, 70, 56, 0.10);
-}
-
-input {
-    padding: 15px;
-    border: 1px solid #C4A77D;
-    border-radius: 5px;
-    background-color: white;
-    font-family: "Times New Roman", serif;
-    font-size: 17px;
-    outline: none;
-}
-
-input:focus {
-    border-color: #354638;
-}
-
-
-
-
-
-form h3 {
-    color: #352106;
+    color: #741a1a;
     font-size: 21px;
     margin-bottom: 5px;
 }
 
-.choice-container {
-    display: flex;
-    flex-direction: column;
-    gap: 12px;
+.card p {
+    font-size: 16px;
 }
 
-.choice-container label {
+/* PRICE LIST */
+.price-list {
+    text-align: center;
+}
+
+.price-container {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 20px;
+    margin-top: 30px;
+}
+
+.price-card {
+    background-color: #fff;
+    border: 1px solid #d3aeae;
+    border-radius: 10px;
+    padding: 25px 15px;
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.08);
+}
+
+.price-card h3 {
+    color: #741a1a;
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+.price-card p {
+    font-size: 18px;
+}
+
+/* RESERVATION */
+.reserve {
+    max-width: 850px;
+    margin: auto;
+}
+
+.reserve form {
+    background-color: #fff;
+    padding: 30px;
+    border: 1px solid #d3aeae;
+    border-radius: 10px;
+}
+
+.reserve h3 {
+    color: #741a1a;
+    font-size: 23px;
+    margin-bottom: 15px;
+}
+
+.reserve label {
+    display: block;
+    margin: 12px 0 5px;
     font-size: 17px;
-    color: #352106;
 }
 
-.choice-container input[type="checkbox"] {
-    accent-color: #741a1a;
+.reserve input,
+.reserve select,
+.reserve textarea {
+    width: 100%;
+    padding: 11px;
+    border: 1px solid #b99a9a;
+    border-radius: 5px;
+    background-color: #FAF8F2;
+    font-family: "Times New Roman", serif;
+    font-size: 16px;
+}
+
+.reserve input[type="checkbox"] {
+    width: auto;
     margin-right: 8px;
 }
 
-form select {
-    padding: 15px;
-    border: 1px solid #C4A77D;
-    border-radius: 5px;
-    background-color: white;
-    font-family: "Times New Roman", serif;
-    font-size: 17px;
-}
-
-
-
-
-
-button {
-    background-color: #741a1a;
+.reserve button {
+    display: block;
+    width: 100%;
+    margin-top: 25px;
+    padding: 13px;
     border: none;
-    color: #FAF8F2;
-    padding: 15px;
     border-radius: 5px;
-    cursor: pointer;
-    font-size: 18px;
+    background-color: #741a1a;
+    color: #FAF8F2;
     font-family: "Times New Roman", serif;
+    font-size: 18px;
+    cursor: pointer;
     transition: 0.3s;
 }
 
-button:hover {
-    background-color: #C4A77D;
-    color: #352106;
+.reserve button:hover {
+    background-color: #352106;
 }
 
-
-
-
-
-.footer {
-    width: 100vw;
-    height: 200px;
-    max-width: none;
-    margin-left: calc(50% - 50vw);
-    margin-right: calc(50% - 50vw);
-    padding: 15px 50px;
-    box-sizing: border-box;
-    background-color: #741a1a;
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    align-items: center;
-}
-
-.footer h2 {
-    font-size: 28px;
-    margin: 0 0 5px;
-    color: #FAF8F2;
-}
-
-.footer p {
-    font-size: 16px;
-    margin: 5px 0;
-    color: #FAF8F2;
-}
-
-.footer-links {
-    margin: 10px 0;
-}
-
-.footer-links a {
-    text-decoration: none;
-    margin: 0 15px;
-    font-size: 16px;
-    color: #FAF8F2;
-}
-
-.footer-links a:hover {
-    color: #C4A77D;
-}
-
-.footer .copyright {
-    border-top: 1px solid #d3aeae;
-    padding-top: 10px;
-    margin: 5px 0 0;
-    font-size: 14px;
-}
-
-
-
-
-
-/* RESERVATION SUMMARY POPUP */
-
-.popup-overlay {
+/* POPUP */
+.popup {
     display: none;
     position: fixed;
-    z-index: 9999;
+    z-index: 1000;
     top: 0;
     left: 0;
     width: 100%;
     height: 100%;
     background-color: rgba(0, 0, 0, 0.6);
-
     justify-content: center;
     align-items: center;
+    padding: 20px;
 }
 
-.popup-box {
+.popup-content {
     background-color: #FAF8F2;
-    width: 90%;
+    width: 100%;
     max-width: 450px;
     padding: 30px;
     border-radius: 10px;
-    box-sizing: border-box;
-    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.2);
-    max-height: 85vh;
-    overflow-y: auto;
+    text-align: center;
 }
 
-.popup-box h2 {
-    text-align: center;
-    color: #352106;
+.popup-content h2 {
+    color: #741a1a;
+    margin-bottom: 15px;
+}
+
+.popup-content p {
     margin-bottom: 10px;
-    font-size: 28px;
 }
 
-.success-message {
-    text-align: center;
-    color: #354638;
-    margin-bottom: 25px;
-    font-size: 16px;
-}
-
-#summaryDetails p {
-    color: #352106;
-    font-size: 16px;
-    margin: 12px 0;
-    line-height: 1.5;
-}
-
-.total-price {
-    display: flex;
-    justify-content: space-between;
-    border-top: 1px solid #C4A77D;
-    padding-top: 18px;
+.popup-content button {
     margin-top: 20px;
-    font-size: 20px;
-    font-weight: bold;
-    color: #741A1A;
+    padding: 10px 25px;
+    background-color: #741a1a;
+    color: #FAF8F2;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
 }
 
-.popup-box button {
-    width: 100%;
-    margin-top: 25px;
+/* FOOTER */
+footer {
+    background-color: #741a1a;
+    color: #FAF8F2;
+    text-align: center;
+    padding: 25px 15px;
+}
+
+footer a {
+    color: #FAF8F2;
+    text-decoration: none;
+}
+
+/* TABLET */
+@media screen and (max-width: 900px) {
+    .product-container,
+    .price-container {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    nav {
+        padding: 20px 5%;
+    }
+}
+
+/* MOBILE */
+@media screen and (max-width: 600px) {
+    nav {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 14px;
+        padding: 18px 10px;
+        width: 100%;
+    }
+
+    .logo {
+        display: block;
+        width: 100%;
+        text-align: center;
+        font-size: 25px;
+    }
+
+    .nav-links {
+        display: flex;
+        flex-direction: row;
+        justify-content: center;
+        align-items: center;
+        flex-wrap: wrap;
+        gap: 8px;
+        width: 100%;
+    }
+
+    .nav-links li {
+        display: block;
+    }
+
+    .nav-links a {
+        display: block;
+        font-size: 14px;
+        padding: 8px 12px;
+        white-space: nowrap;
+    }
+
+    .hero {
+        min-height: 55vh;
+        padding: 45px 15px;
+    }
+
+    .hero h1 {
+        font-size: 42px;
+        letter-spacing: 1px;
+    }
+
+    .hero p {
+        font-size: 17px;
+    }
+
+    section {
+        padding: 45px 5%;
+    }
+
+    section h2 {
+        font-size: 28px;
+    }
+
+    .product-container,
+    .price-container {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 12px;
+    }
+
+    .card {
+        padding: 10px;
+    }
+
+    .card img {
+        height: 140px;
+    }
+
+    .card h3 {
+        font-size: 18px;
+    }
+
+    .price-card {
+        padding: 18px 10px;
+    }
+
+    .price-card h3 {
+        font-size: 17px;
+    }
+
+    .price-card p {
+        font-size: 16px;
+    }
+
+    .reserve form {
+        padding: 20px 15px;
+    }
+}
+
+/* SMALL MOBILE */
+@media screen and (max-width: 360px) {
+    .logo {
+        font-size: 23px;
+    }
+
+    .nav-links {
+        gap: 6px;
+    }
+
+    .nav-links a {
+        font-size: 13px;
+        padding: 7px 10px;
+    }
+
+    .hero h1 {
+        font-size: 36px;
+    }
+
+    .product-container,
+    .price-container {
+        grid-template-columns: 1fr;
+    }
 }
