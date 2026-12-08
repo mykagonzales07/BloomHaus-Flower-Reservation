@@ -1,4 +1,3 @@
-
 * {
     margin: 0;
     padding: 0;
@@ -16,7 +15,10 @@ body {
     line-height: 1.6;
 }
 
-/* NAVIGATION */
+
+
+
+
 nav {
     display: flex;
     justify-content: space-between;
@@ -56,7 +58,10 @@ nav {
     color: #741a1a;
 }
 
-/* HERO */
+
+
+
+
 .hero {
     min-height: 75vh;
     display: flex;
@@ -80,7 +85,10 @@ nav {
     color: #352106;
 }
 
-/* GENERAL SECTIONS */
+
+
+
+
 section {
     padding: 65px 8%;
 }
@@ -92,7 +100,10 @@ section h2 {
     margin-bottom: 30px;
 }
 
-/* ABOUT */
+
+
+
+
 .about {
     text-align: center;
     background-color: #fff6dc;
@@ -109,7 +120,10 @@ ul {
     padding-left: 0;
 }
 
-/* PRODUCTS */
+
+
+
+
 .products {
     text-align: center;
     color: #352106;
@@ -158,7 +172,10 @@ ul {
     font-size: 16px;
 }
 
-/* PRICE LIST */
+
+
+
+
 .price-list {
     text-align: center;
 }
@@ -190,7 +207,10 @@ ul {
     font-size: 18px;
 }
 
-/* RESERVATION */
+
+
+
+
 .reserve {
     max-width: 850px;
     margin: auto;
@@ -253,7 +273,10 @@ ul {
     color: #741a1a;
 }
 
-/* RESERVATION SUMMARY POPUP */
+
+
+
+
 #summaryPopup {
     display: none;
     position: fixed;
@@ -335,7 +358,10 @@ ul {
     background-color: #352106;
 }
 
-/* FOOTER */
+
+
+
+
 footer {
     background-color: #741a1a;
     color: #FAF8F2;
@@ -348,7 +374,10 @@ footer a {
     text-decoration: none;
 }
 
-/* TABLET */
+
+
+
+
 @media screen and (max-width: 900px) {
     .product-container,
     .price-container {
@@ -360,7 +389,10 @@ footer a {
     }
 }
 
-/* MOBILE */
+
+
+
+
 @media screen and (max-width: 600px) {
     nav {
         display: flex;
@@ -393,7 +425,7 @@ footer a {
         display: block;
     }
 
-    /* MOBILE NAVIGATION FIX */
+    
     nav .nav-links li a {
         display: block !important;
         color: #741a1a !important;

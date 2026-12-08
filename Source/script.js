@@ -1,10 +1,8 @@
 
 const form = document.getElementById('reserveForm');
 
-// Hide reservation summary when the page first loads
 document.getElementById('summaryPopup').style.display = "none";
 
-// Get today's date using local time
 function getToday() {
     const today = new Date();
 
@@ -15,7 +13,10 @@ function getToday() {
     return `${year}-${month}-${day}`;
 }
 
-// Get minimum claiming date (2 days from today)
+
+
+
+
 function getMinimumDate() {
     const today = new Date();
 
@@ -29,12 +30,18 @@ function getMinimumDate() {
     return `${year}-${month}-${day}`;
 }
 
-// Set minimum date in the date picker
+
+
+
+
 const dateInput = form.querySelector('input[name="date"]');
 
 dateInput.min = getMinimumDate();
 
-// Reservation form submission
+
+
+
+
 form.addEventListener('submit', function(event) {
 
     event.preventDefault();
@@ -44,7 +51,7 @@ form.addEventListener('submit', function(event) {
     const contact = form.contact.value;
     const date = form.date.value;
 
-    // Check if a flower is selected
+   
     const flowers = form.querySelectorAll(
         'input[name="flowers"]:checked'
     );
@@ -60,7 +67,7 @@ form.addEventListener('submit', function(event) {
         selectedFlowers.push(flower.value);
     });
 
-    // Check quantity
+    
     const quantity = Number(form.quantity.value);
 
     if (
@@ -73,7 +80,7 @@ form.addEventListener('submit', function(event) {
         return;
     }
 
-    // Check claiming date
+    
     const minimumDate = getMinimumDate();
 
     if (date < minimumDate) {
@@ -81,7 +88,7 @@ form.addEventListener('submit', function(event) {
         return;
     }
 
-    // Get arrangement and price
+    
     const arrangement = form.arrangement;
 
     const arrangementName =
@@ -89,10 +96,10 @@ form.addEventListener('submit', function(event) {
 
     const price = Number(arrangement.value);
 
-    // Calculate total price
+    
     const total = price * quantity;
 
-    // Format claiming date
+    
     const formattedDate = new Date(
         date + "T00:00:00"
     ).toLocaleDateString("en-PH", {
@@ -101,7 +108,7 @@ form.addEventListener('submit', function(event) {
         day: "numeric"
     });
 
-    // Display reservation summary
+    
     const summaryDetails =
         document.getElementById('summaryDetails');
 
@@ -115,16 +122,19 @@ form.addEventListener('submit', function(event) {
         <p><strong>Claiming Date:</strong> ${formattedDate}</p>
     `;
 
-    // Display total price
+    
     document.getElementById('totalPrice').textContent =
         "₱" + total.toLocaleString("en-PH");
 
-    // Show reservation popup only after successful submission
+    
     document.getElementById('summaryPopup').style.display = "flex";
 
 });
 
-// Close reservation popup
+
+
+
+
 function closePopup() {
     document.getElementById('summaryPopup').style.display = "none";
 }
