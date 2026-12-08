@@ -397,13 +397,21 @@ footer a {
     }
 
     .nav-links a {
-        display: block;
-        font-size: 17px;
-        padding: 8px 12px;
-        white-space: nowrap;
-        color: #FAF8F2;
-    }
+    display: block;
+    font-size: 17px;
+    padding: 8px 12px;
+    white-space: nowrap;
+    color: #741a1a;
+    background-color: #FAF8F2;
+    border: 1px solid #FAF8F2;
+    border-radius: 5px;
+}
 
+    .nav-links a:hover {
+    background-color: #fff6dc;
+    color: #741a1a;
+    }
+    
     .hero {
         min-height: 55vh;
         padding: 45px 15px;
