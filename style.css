@@ -11,7 +11,7 @@ html {
 
 body {
     font-family: "Times New Roman", serif;
-    background-color: #fffdec;
+    background-color: #fff6dc;
     color: #352106;
     line-height: 1.6;
 }
@@ -95,7 +95,7 @@ section h2 {
 /* ABOUT */
 .about {
     text-align: center;
-    background-color: #fffdec;
+    background-color: #fff6dc;
 }
 
 .about p {
@@ -194,7 +194,7 @@ ul {
 .reserve {
     max-width: 850px;
     margin: auto;
-    background-color: #fffdec;
+    background-color: #fff6dc;
 }
 
 .reserve form {
